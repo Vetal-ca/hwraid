@@ -2,7 +2,7 @@
 # MegaCli comes from the hwraid.le-vert.net Debian repository (same maintainer
 # as this repo); megaclisas-status from wrapper-scripts/ of this checkout.
 #
-#   docker build -f docker/Dockerfile -t vetalca/megacli:<tag> .
+#   docker build -f docker/Dockerfile -t ghcr.io/vetal-ca/megacli:<tag> .
 #   docker run --rm --privileged vetalca/megacli                  # megaclisas-status
 #   docker run --rm --privileged vetalca/megacli megacli -PDList -aALL -NoLog
 FROM debian:trixie-slim
